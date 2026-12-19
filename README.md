@@ -22,7 +22,7 @@ Each challenge has its own folder containing the source code and other resources
 | Day 06 | Coming Soon | - | - |
 | Day 07 | Coming Soon | - | - |
 | Day 08 | Coming Soon | - | - |
-| Day 09 | Personal CV Website | [View Files](./Day-09/) | Coming Soon |
+| Day 09 | Personal CV Website | [View Files]([./Day-09/](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-09%20cv%20website)) | Coming Soon |
 | Day 10 | Coming Soon | - | - |
 
 ## 💻 Technologies
