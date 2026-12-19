@@ -32,7 +32,7 @@ Each challenge has its own folder containing the source code and other resources
 - JavaScript
 - Other technologies as I progress.
 
- 🎯 Learning Objectives
+ ## 🎯 Learning Objectives
 
 - Strengthen my programming and problem-solving skills.
 - Apply concepts learned during classes.
