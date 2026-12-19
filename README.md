@@ -48,4 +48,4 @@ Learning, building, and growing with TS Academy.
 
 ---
 
-*This repository is continuously updated as I complete more challenges.*
+*This repository is continuously updated as I complete more challenges.
