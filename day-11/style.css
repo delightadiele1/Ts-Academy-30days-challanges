@@ -1,6 +1,7 @@
 body{
     color: pink;
     font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid  blue;
 }
 
 .heading {
@@ -15,4 +16,3 @@ h1 {
     color:blue;
 }
 
-/* h1{color */
