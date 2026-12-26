@@ -1,0 +1,123 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-auto-rows: 50px auto 50px;
+    grid-template-areas: 'hd hd hd hd hd hd hd hd hd' 'mn mn mn mn mn mn mn sb sb' 'ft ft ft ft ft ft ft ft ft';
+    gap: 0.5rem;
+}
+
+.el {
+    background-color: rebeccapurple;
+    color:#fff;
+    display: grid;
+    place-content: center;
+}
+
+.header {
+    grid-area: hd
+}
+
+.sidebar {
+    grid-area: sb;
+    background-color: blue;
+}
+
+.footer {
+    grid-area: ft;
+}
+
+.container {
+    grid-area: mn;
+    min-height: 400px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr 2fr) ;
+    grid-auto-rows: minmax(150px, auto);
+    gap: 1rem;
+    
+
+}
+
+.box {
+    background-color: #000;
+    color:#fff;
+    font-size: 2rem;
+    padding: 0.5rem
+}
+
+.box:first-child {
+    background-color: #00f;
+    grid-column: 1 / 4;
+    grid-row: 1 / 3;
+
+    display: grid;
+    place-content: center;
+    
+}
+
+.box:nth-child(2) {
+    background-color: #0f0;
+    grid-column: 1 / 5;
+    grid-row: 3 / 4;
+}
+
+.box:last-child {
+    background-color: #f00
+} */
+
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: repeat(9, 1fr);
+    grid-auto-rows: minmax(50px, auto);
+    grid-template-areas: 'hd hd hd hd hd hd hd hd hd' 'mn mn mn mn mn mn mn sb sb' 'ft ft ft ft ft ft ft ft ft';
+    column-gap: 16px;
+}
+
+.el {
+    font-family: 'Courier New', Courier, monospace;
+    display: grid;
+    place-content: center;
+}
+
+.header {
+    grid-area: hd;
+    background-color: aqua;
+}
+
+.sidebar {
+    grid-area: sb;
+    background-color: brown;
+}
+
+.footer {
+    grid-area: ft;
+    background-color: blueviolet;
+}
+
+.main {
+    grid-area: mn;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.img-box img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.featured {
+    grid-column: span 2;
+}
