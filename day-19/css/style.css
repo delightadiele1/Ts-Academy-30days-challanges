@@ -105,6 +105,22 @@ button,
   transition: all 0.3s ease;
 }
 
+.service-card:focus-within,
+.btn:focus,
+button:focus {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 3px;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  border: none;
+  outline: 2px solid var(--secondary-color);
+  outline-offset: 1px;
+}
+
 .service-card:hover,
 .img-box:hover {
   transform: translateY(-5px);
