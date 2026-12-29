@@ -31,8 +31,9 @@ Each challenge has its own folder containing the source code and other resources
 | Day 15 | flexbox                                                    | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-15)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-15/)            |
 | Day 16 | css grid                                                   | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-16)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-16/)            |
 | Day 19 | Mini project, reponsive landing page                       | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-19)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-19/)            |
-| Day 19 | Intro to JavaScript, the console, variables and data types | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-20)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-20/)            |
-| Day 19 | Operators and conditions                                   | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-21)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-21/)            |
+| Day 20 | Intro to JavaScript, the console, variables and data types | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-20)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-20/)            |
+| Day 21 | Operators and conditions                                   | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-21)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-21/)            |
+| Day 22 | Loops and Arrays                                           | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-22)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-22/)            |
 
 ## 💻 Technologies
 
