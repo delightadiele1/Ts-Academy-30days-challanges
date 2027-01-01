@@ -36,6 +36,7 @@ Each challenge has its own folder containing the source code and other resources
 | Day 22 | Loops and Arrays                                           | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-22)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-22/)            |
 | Day 23 | Functions                                                  | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-23)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-23/)            |
 | Day 24 | The DOM                                                    | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-24)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-24/)            |
+| Day 25 | Events and Form Handling                                   | [View Files](https://github.com/delightadiele1/Ts-Academy-30days-challanges/tree/main/day-25)                | [Live Preview](https://delightadiele1.github.io/Ts-Academy-30days-challanges/day-25/)            |
 
 ## 💻 Technologies
 
